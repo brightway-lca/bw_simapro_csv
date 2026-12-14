@@ -86,7 +86,8 @@ Line number: {line_no}
             return undefined_distribution(amount)
         return {
             "uncertainty type": NormalUncertainty.id,
-            "scale": math.sqrt(field1),
+            # SimaPro's field is "SD^2 or 2*SD"; for normal distributions it is 2*SD
+            "scale": field1 / 2,
             "loc": amount,
             "negative": amount < 0,
             "amount": amount,
