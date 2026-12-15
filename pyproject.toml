@@ -29,10 +29,13 @@ classifiers = [
 ]
 requires-python = ">=3.9"
 dependencies = [
+    "asteval",
+    "astunparse",
     "bw2parameters",
     "multifunctional>=0.7.1",
     "ftfy",
     "loguru",
+    "numpy",
     "platformdirs",
     "pydantic",
     "python-dateutil",
