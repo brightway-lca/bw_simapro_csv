@@ -36,7 +36,7 @@ dependencies = [
     "multifunctional>=0.7.1",
     "ftfy",
     "loguru",
-    "numpy",
+    "numpy>=2",
     "platformdirs",
     "pydantic",
     "python-dateutil",
