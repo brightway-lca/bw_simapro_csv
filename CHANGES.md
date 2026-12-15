@@ -1,9 +1,13 @@
 # `bw_simapro_csv` Changelog
 
-## Unreleased
+## [0.6] - 2026-12-15
 
-* Read the uncertainty field of normal distributions as `2*SD` (SimaPro's "SD^2 or 2*SD" field) instead of as a variance
+* [#52 - Require Python 3.11 or later; test on 3.11 to 3.15](https://github.com/brightway-lca/bw_simapro_csv/pull/52)
+* [#51 - Read the uncertainty field of normal distributions as `2*SD` (SimaPro's "SD^2 or 2*SD" field) instead of as a variance](https://github.com/brightway-lca/bw_simapro_csv/pull/51)
 * [#44 - `original_formula` keeps the formula as written, not the Python `prepare_formulas` made of it](https://github.com/brightway-lca/bw_simapro_csv/pull/44)
+* [#53 - Use `ast.unparse` instead of `astunparse`; substituted formulas no longer have redundant parentheses](https://github.com/brightway-lca/bw_simapro_csv/pull/53)
+* [#49 - Declare `asteval` and `numpy` (version 2 or later) as dependencies](https://github.com/brightway-lca/bw_simapro_csv/pull/49)
+* [#50 - Leave tests out of the sdist](https://github.com/brightway-lca/bw_simapro_csv/pull/50)
 
 ## [0.5] - 2026-08-31
 
