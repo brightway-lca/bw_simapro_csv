@@ -3,6 +3,7 @@
 ## Unreleased
 
 * Read the uncertainty field of normal distributions as `2*SD` (SimaPro's "SD^2 or 2*SD" field) instead of as a variance
+* [#44 - `original_formula` keeps the formula as written, not the Python `prepare_formulas` made of it](https://github.com/brightway-lca/bw_simapro_csv/pull/44)
 
 ## [0.5] - 2026-08-31
 
