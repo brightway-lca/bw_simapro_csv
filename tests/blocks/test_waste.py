@@ -25,5 +25,5 @@ def test_waste_block(fixtures_dir):
         w["comment"]
         == "Composting of dehydrated manure (30-50% DM). Manure includes the impacts of dehydration."
     )
-    assert w["formula"] == "(((1034 * 0.6684) * 0.59) * 0.03)"
+    assert w["formula"] == "1034 * 0.6684 * 0.59 * 0.03"
     assert math.isclose(w["amount"], 1034 * 0.6684 * 0.59 * 0.03)

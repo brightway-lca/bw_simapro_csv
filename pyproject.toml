@@ -31,7 +31,6 @@ classifiers = [
 requires-python = ">=3.11"
 dependencies = [
     "asteval",
-    "astunparse",
     "bw2parameters",
     "multifunctional>=0.7.1",
     "ftfy",

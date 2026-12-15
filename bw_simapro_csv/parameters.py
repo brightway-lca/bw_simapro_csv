@@ -4,7 +4,6 @@ from copy import deepcopy
 from typing import Iterable, Pattern, Type
 
 from asteval.astutils import NameFinder
-from astunparse import unparse
 from loguru import logger
 
 
@@ -233,7 +232,7 @@ class FormulaSubstitutor:
     def __call__(self, formula):
         parsed = ast.parse(formula)
         self.visitor.visit(parsed)
-        return unparse(parsed).strip()
+        return ast.unparse(parsed).strip()
 
 
 def substitute_in_formulas(obj: dict, visitor: Type, formula_field: str = "formula") -> dict:
