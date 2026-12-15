@@ -121,4 +121,4 @@ def test_substitute_in_formulas_keeps_the_formula_as_written():
 
 def test_substitute_in_formulas_keeps_the_formula_when_only_names_change():
     result = substitute_in_formulas({"formula": "a * 2"}, FormulaSubstitutor({"A": "SP_A"}))
-    assert (result["formula"], result["original_formula"]) == ("(SP_A * 2)", "a * 2")
+    assert (result["formula"], result["original_formula"]) == ("SP_A * 2", "a * 2")

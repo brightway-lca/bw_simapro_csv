@@ -9,7 +9,7 @@ def test_issue_18(fixtures_dir):
     assert len(given.blocks) == 5
 
     mat_fuel = given.blocks[1].blocks["Materials/fuels"].parsed
-    assert mat_fuel[0]["formula"] == "((4.8 * SP_VARIABLE_NAME) / ((7 * 0.9) - 3))"
+    assert mat_fuel[0]["formula"] == "4.8 * SP_VARIABLE_NAME / (7 * 0.9 - 3)"
     assert mat_fuel[0]["original_formula"] == "4.8*variable_name/((7*0.9)-3)"
     assert isinstance(mat_fuel[0]["amount"], Number)
 
