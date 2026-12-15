@@ -116,7 +116,7 @@ def test_distribution_lognormal_invalid_0_sigma():
 def test_distribution_normal_valid():
     # SimaPro inputs follow previous ecoinvent formats and are:
     # amount - mean
-    # field1 - sigma ^ 2
+    # field1 - 2 * sigma
     expected = {
         "uncertainty type": NormalUncertainty.id,
         "scale": 2.0,
@@ -139,7 +139,7 @@ def test_distribution_normal_valid():
 def test_distribution_normal_valid_negative():
     # SimaPro inputs follow previous ecoinvent formats and are:
     # amount - mean
-    # field1 - sigma ^ 2
+    # field1 - 2 * sigma
     expected = {
         "uncertainty type": NormalUncertainty.id,
         "scale": 2.0,
@@ -162,7 +162,7 @@ def test_distribution_normal_valid_negative():
 def test_distribution_normal_valid_zero():
     # SimaPro inputs follow previous ecoinvent formats and are:
     # amount - mean
-    # field1 - sigma ^ 2
+    # field1 - 2 * sigma
     expected = {
         "uncertainty type": NormalUncertainty.id,
         "scale": 2.0,
@@ -180,6 +180,20 @@ def test_distribution_normal_valid_zero():
         "line_no": 7,
     }
     assert distribution(**given) == expected
+
+
+def test_distribution_normal_field_is_twice_sigma():
+    # field1 = 2 * sigma = 0.2, so sigma = 0.1 (not sqrt(0.2) = 0.447)
+    given = {
+        "amount": "1",
+        "kind": "Normal",
+        "field1": "0.2",
+        "field2": "0",
+        "field3": "0",
+        "decimal_separator": ".",
+        "line_no": 7,
+    }
+    assert distribution(**given)["scale"] == pytest.approx(0.1)
 
 
 def test_distribution_normal_invalid_0_sigma():

@@ -1,5 +1,9 @@
 # `bw_simapro_csv` Changelog
 
+## Unreleased
+
+* Read the uncertainty field of normal distributions as `2*SD` (SimaPro's "SD^2 or 2*SD" field) instead of as a variance
+
 ## [0.5] - 2026-08-31
 
 * Fix [#32 - CSV format 7.0.0 exports have no {SimaPro x.y.z} header line, so cannot be read](https://github.com/brightway-lca/bw_simapro_csv/issues/32)
